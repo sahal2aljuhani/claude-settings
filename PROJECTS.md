@@ -355,3 +355,8 @@
 - **مكان الحفظ:**
   - الداشبورد: باب «المال» ← «الباقات والأسعار»، والبيانات في `company.pricing` بقاعدة `ramz/org`.
   - مهارتا `ramz-marketing` و`ramz-accounting`.
+
+### مهارات Blender ثلاثي الأبعاد (1 ديسمبر 2026)
+- **ما ثُبّت:** 94 مهارة من `arjun988/blender-skills` (رخصة MIT) في `.claude/skills/`، ومعها مجلد مراجع مشترك `references/`.
+- **البداية دائماً:** بمهارة `blender-director`.
+- **الاستخدام:** Blender يعمل على جهاز المالك عبر موصل BlenderMCP. خطوات الإعداد في `BLENDER-SETUP.md`.
